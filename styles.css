@@ -176,6 +176,7 @@
 
 .standardCardExp{
     border-color: #525765;
+    justify-content: space-between;
 }
 
 .standardViewExp{
