@@ -142,7 +142,11 @@
 }
 
 .projCards{
+    display: flex;
     background-color: transparent;
+    flex-direction: row;
+    gap: 1.875rem;
+    flex-wrap: wrap;
 }
 
 .cardTitle{
