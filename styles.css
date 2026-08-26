@@ -147,7 +147,7 @@
     flex-direction: row;
     justify-content: space-between;
     flex-wrap: wrap;
-    gap: 2.5rem;
+    gap: 1.875rem;
 }
 
 .cardTitle{
